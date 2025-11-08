@@ -1,0 +1,197 @@
+/* ----------------------------
+🌸 RAMDEV CAKE SHOP THEME
+Modern, soft bakery look
+----------------------------- */
+
+/* 🌈 Global Settings */
+body {
+  background-color: #fff9f7;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: #ff7d7d;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #ff5757;
+}
+
+/* 🌸 Navbar */
+.navbar {
+  background: linear-gradient(90deg, #ffb6c1, #ff7d7d);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: white !important;
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+  color: white !important;
+  margin-left: 10px;
+  transition: transform 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  transform: scale(1.1);
+}
+
+/* 🎂 Hero Section */
+.jumbotron, .hero {
+  background: linear-gradient(135deg, #ffe2e2 0%, #fff5f2 100%);
+  border-radius: 15px;
+  padding: 50px 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.hero h1 {
+  color: #ff4e50;
+  font-weight: 700;
+}
+
+.hero p {
+  color: #555;
+  margin-top: 10px;
+}
+
+.hero .btn-primary {
+  background: #ff7d7d;
+  border: none;
+  padding: 10px 25px;
+  font-size: 18px;
+  border-radius: 25px;
+  transition: all 0.3s;
+}
+
+.hero .btn-primary:hover {
+  background: #ff4e50;
+  transform: translateY(-2px);
+}
+
+/* 🧁 Cards for cakes */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.card-title, .card h5 {
+  font-weight: 600;
+  color: #ff4e50;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* 💳 Buttons */
+.btn-primary, .btn-success, .btn-danger {
+  border-radius: 25px;
+  font-weight: 500;
+  padding: 8px 20px;
+}
+
+.btn-primary {
+  background-color: #ff7d7d;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #ff4e50;
+}
+
+.btn-success {
+  background-color: #5cb85c;
+}
+
+.btn-success:hover {
+  background-color: #449d44;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* 🍰 Tables */
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #ffe6e6;
+  color: #333;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* 📱 Forms */
+input.form-control, textarea.form-control, select.form-select {
+  border-radius: 10px;
+  border: 1px solid #ffc0cb;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #ff7d7d !important;
+  box-shadow: 0 0 5px #ffb6c1 !important;
+}
+
+/* 🧾 Alerts */
+.alert {
+  border-radius: 10px;
+}
+
+/* 🦶 Footer */
+footer {
+  background-color: #ffb6c1;
+  color: white;
+  padding: 15px 0;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card, .hero, .navbar, footer {
+  animation: fadeIn 0.6s ease;
+}
+/* 🍰 ABOUT PAGE */
+.hero-about {
+  background: linear-gradient(135deg, #fff0f5, #ffe6e6);
+}
+
+/* 💌 CONTACT PAGE */
+.hero-contact {
+  background: linear-gradient(135deg, rgba(255,99,132,0.7), rgba(255,182,193,0.8)),
+              url('https://images.unsplash.com/photo-1605475121090-067e3c8128ce?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
